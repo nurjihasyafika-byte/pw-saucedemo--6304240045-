@@ -25,7 +25,7 @@ test.describe('Belanja & checkout', () => {
     await checkoutPage.finish();
 
     await expect(page).toHaveURL(/checkout-complete\.html/);
-    await expect(checkoutPage.completeHeader).toHaveText('Thank you for your order!');
+    await expect(checkoutPage.completeHeader).toHaveText('Terima Kasih!');
   });
 
   test('checkout gagal jika kode pos kosong', async ({ loggedIn, inventoryPage, cartPage, checkoutPage }) => {
